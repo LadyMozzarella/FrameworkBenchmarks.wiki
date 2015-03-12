@@ -1,1 +1,1 @@
-(Home)[https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Home]
+[Home](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Home)
