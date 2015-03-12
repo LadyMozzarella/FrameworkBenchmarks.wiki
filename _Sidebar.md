@@ -8,4 +8,4 @@
 ##Contribute
 
 ##Community
-* [Join the Conversation](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Contact)
+* [Join the Conversation](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Join-the-Conversation)
