@@ -6,3 +6,6 @@
 ##Setup
 
 ##Contribute
+
+##Community
+* [Join the Conversation](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Contact)
