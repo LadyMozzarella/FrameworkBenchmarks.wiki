@@ -1,12 +1,12 @@
 ##TechEmpower Framework Benchmarks
-##About
+###About
 
 * [Overview](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Overview)
 * 
 
-##Setup
+###Setup
 
-##Contribute
+###Contribute
 
-##Community
+###Community
 * [Join the Conversation](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Join-the-Conversation)
