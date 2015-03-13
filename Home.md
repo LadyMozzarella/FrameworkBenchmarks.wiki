@@ -2,7 +2,7 @@ __TechEmpower Framework Benchmarks__ is a performance comparison of many web app
 
 _Note: We're using the word "framework" loosely to refer to platforms, micro-frameworks, and full-stack frameworks._
 
-In a [March 2013 blog entry](https://www.techempower.com/blog/2013/03/28/frameworks-round-1/), we published the results of comparing the performance of several web application frameworks executing simple but representative tasks: serializing JSON objects and querying databases. Since then, community input has been tremendous. We—speaking now for all contributors to the project—have been regularly updating the test implementations, expanding coverage, and capturing results in semi-regular updates that we call "rounds."
+
 
 [Read more and see the latest results of our tests on Amazon EC2 and physical hardware](http://www.techempower.com/benchmarks/). 
 
