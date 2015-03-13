@@ -1,5 +1,5 @@
-#Test Type 1: JSON Serialization
-This test exercises the framework fundamentals including keep-alive support, request routing, request header parsing, object instantiation, JSON serialization, response header generation, and request count throughput.
+#Test Type 1
+The __JSON Serialization__ test exercises the framework fundamentals including keep-alive support, request routing, request header parsing, object instantiation, JSON serialization, response header generation, and request count throughput.
 
 ##Requirements
 
