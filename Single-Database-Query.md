@@ -1,5 +1,5 @@
-#Test type 2: Single database query
-This test exercises the framework's object-relational mapper (ORM), random number generator, database driver, and database connection pool.
+#Test type 2
+The __Single Database Query__ test exercises the framework's object-relational mapper (ORM), random number generator, database driver, and database connection pool.
 
 ##Requirements
 
