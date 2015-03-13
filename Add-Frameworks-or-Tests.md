@@ -1,4 +1,4 @@
-[Setup a development environment](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/deployment), typically by using a 
+[Setup a development environment](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Development-Environment), typically by using a 
 remote server dedicated to this project or by using a virtual machine. 
 Here's a short example: 
     
@@ -15,7 +15,7 @@ vagrant@TFB-all:~/FrameworkBenchmarks$ toolset/run-tests.py --install server --m
 
 Then enable Travis-CI on your project fork, so that any commits you send
 to Github are automatically verified for correctness (e.g. meeting all 
-[benchmark requirements](http://www.techempower.com/benchmarks/#section=code)). 
+[benchmark requirements](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#requirements)). 
 This is as simple as going to travis-ci.org, using the 
 `Log in with Github` button, and enabling Travis-CI for your fork.
 When your development is done and your changes pass the Travis-CI verification,
