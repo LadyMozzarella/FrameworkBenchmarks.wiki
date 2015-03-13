@@ -12,12 +12,10 @@
 * [Terminology](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Terminology)
 * [Expected Questions](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki//Expected-Questions)
 
-####Contribute
-* [Add Frameworks or Tests](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Add-Frameworks-or-Tests)
-* [Contributing Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Contributing-Guide)
-
 ####Development
 * [Getting Started](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Getting-Started)
+* [Add Frameworks or Tests](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Add-Frameworks-or-Tests)
+* [Contributing Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Contributing-Guide)
 * [Software Installation Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Installation-Guide)
 * [Testing and Debugging](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Testing-and-Debugging)
 * [Run the Benchmark](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Running-the-Benchmark)
