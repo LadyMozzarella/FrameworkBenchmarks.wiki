@@ -5,5 +5,3 @@ __TechEmpower Framework Benchmarks__ is a performance comparison of many web app
 _Note: We're using the word "framework" loosely to refer to platforms, micro-frameworks, and full-stack frameworks._
 
 [Read more and see the latest results of our tests on Amazon EC2 and physical hardware](http://www.techempower.com/benchmarks/). 
-
-
