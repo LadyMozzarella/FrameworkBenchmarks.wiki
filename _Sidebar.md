@@ -1,8 +1,8 @@
 ###TechEmpower Framework Benchmarks
 
 ####About
-* [What are Framework Benchmarks?](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Web-Framework-Benchmarks)
-* [What is TechEmpower?](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/TechEmpower)
+* [About the Framework Benchmarks](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Web-Framework-Benchmarks)
+* [About TechEmpower?](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/TechEmpower)
 
 ####Project Information
 * [Basic Concepts](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Concepts)
