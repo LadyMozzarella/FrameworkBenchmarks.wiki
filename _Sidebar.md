@@ -14,11 +14,11 @@
 
 ####Contribute
 * [Quick Start Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Quick-Start-Guide)
-* [Getting Started](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Getting-Started)
 * [Add Frameworks or Tests](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Add-Frameworks-or-Tests)
 * [Contributing Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Contributing-Guide)
 
 ####Development
+* [Getting Started](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Getting-Started)
 * [Software Installation Process](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Installation-Guide)
 * [Testing and Debugging](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Testing-and-Debugging)
 * [Get More Info](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/More-Framework-Info)
