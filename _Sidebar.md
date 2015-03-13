@@ -14,7 +14,7 @@
 
 ####Contribute
 * [Quick Start Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Quick-Start-Guide)
-* [Setup](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Setup)
+* [Getting Started](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Getting-Started)
 * [Add Frameworks or Tests](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Add-Frameworks-or-Tests)
 * [Contributing Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Contributing-Guide)
 
