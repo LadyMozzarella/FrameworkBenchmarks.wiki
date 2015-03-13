@@ -1,5 +1,3 @@
-## Installation Basics
-
 In order for SSH to work appropriately, the user on **each machine** will need to be 
 set up to have passwordless sudo access.
 
