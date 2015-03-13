@@ -13,7 +13,6 @@
 * [Expected Questions](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki//Expected-Questions)
 
 ####Contribute
-* [Quick Start Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Quick-Start-Guide)
 * [Add Frameworks or Tests](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Add-Frameworks-or-Tests)
 * [Contributing Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Contributing-Guide)
 
