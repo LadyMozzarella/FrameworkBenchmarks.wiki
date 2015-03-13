@@ -1,5 +1,5 @@
 #Test type 5: Database updates
-This test is a variation of Test #3 that exercises the ORM's persistence of objects and the database driver's performance at running `UPDATE` statements or similar. The spirit of this test is to exercise a variable number of read-then-write style database operations.
+This test is a variation of [Test #3](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Multiple-Database-Queries) that exercises the ORM's persistence of objects and the database driver's performance at running `UPDATE` statements or similar. The spirit of this test is to exercise a variable number of read-then-write style database operations.
 
 ##Requirements
 1. The recommended URI is __/updates__.
