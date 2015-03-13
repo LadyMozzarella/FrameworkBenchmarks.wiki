@@ -18,10 +18,10 @@
 * [Contributing Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Contributing-Guide)
 * [Software Installation Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Installation-Guide)
 * [Testing and Debugging](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Testing-and-Debugging)
-* [Run the Benchmark](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Running-the-Benchmark)
 
 ####Benchmarking
 * [Getting Started](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Getting-Started-Benchmarking)
+* [Run the Benchmark](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Running-the-Benchmark)
 
 ####Community
 * [Join the Conversation](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Join-the-Conversation)
