@@ -15,18 +15,11 @@ the load generation system, and the web framework. We provide scripts for
 configuring a Linux development environment using either Virtualbox or Amazon EC2,
 and are actively searching for help adding Windows.
 
-If your primary interest is **benchmarking**, then you will need three computers
-(or virtual machines) networked together to fill the three benchmark roles of 
-database server, load generation server, and web framework server. We provide 
-a Vagrant script to setup a full benchmark-ready Linux environment in Amazon EC2.
+You will need three computers (or virtual machines) networked together to fill the three benchmark roles of database server, load generation server, and web framework server. We provide a Vagrant script to setup a full benchmark-ready Linux environment in Amazon EC2.
 
-If you wish to benchmark a framework on a non-Amazon cloud, e.g. Azure or 
-Rackspace, or a framework that requires Windows OS or SQL server, there are 
-some limited helper scripts available at the moment. We welcome any pull requests 
-along these lines. 
+If you wish to benchmark a framework on a non-Amazon cloud, e.g. Azure or Rackspace, or a framework that requires Windows OS or SQL server, there are some limited helper scripts available at the moment. We welcome any pull requests along these lines. 
 
-**Please note**: Running this software will make many modifications to software
-and settings, so it's recommended you either use a VM or hardware dedicated to this project. 
+*Please note: Running this software will make many modifications to software and settings, so it's recommended you either use a VM or hardware dedicated to this project.*
 
 # Benchmark Suite Deployment
 
