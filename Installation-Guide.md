@@ -195,6 +195,3 @@ toolset/run-tests.py --install server --test php* --exclude php-fuel --verbose i
 # prevent the installation from being terminated if you are disconnected
 $ toolset/run-tests.py --install server --verbose --install-only
 ```
-
-
-* Create a [benchmark.cfg file](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Configuration-File)
