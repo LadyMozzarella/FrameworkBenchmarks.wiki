@@ -19,7 +19,7 @@
 
 ####Development
 * [Getting Started](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Getting-Started)
-* [Software Installation Process](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Installation-Guide)
+* [Software Installation Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Installation-Guide)
 * [Testing and Debugging](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Testing-and-Debugging)
 * [Get More Info](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/More-Framework-Info)
 * [Run the Benchmark](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Running-the-Benchmark)
