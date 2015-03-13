@@ -2,6 +2,9 @@
 This test exercises the framework's object-relational mapper (ORM), random number generator, database driver, and database connection pool.
 
 ##Requirements
+
+In addition to the requirements listed below, please note the [general requirements](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#general-requirements) (listed on the [Framework Tests](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests) page) that apply to all implemented tests.
+
 1. For every request, a single row from a __World__ table must be retrieved from a database table.
 2. The recommended URI is __/db__.
 3. The schema for __World__ is __id__ (int, primary key) and __randomNumber__ (int), except for MongoDB, wherein the identity column is <strong>_id</strong>, with the leading underscore.
