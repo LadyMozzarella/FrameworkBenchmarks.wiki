@@ -1,5 +1,5 @@
-#Test type 4: Fortunes
-This test exercises the ORM, database connectivity, dynamic-size collections, sorting, server-side templates, XSS countermeasures, and character encoding.
+#Test type 4
+The __Fortunes__ test exercises the ORM, database connectivity, dynamic-size collections, sorting, server-side templates, XSS countermeasures, and character encoding.
 
 ##Requirements
 
