@@ -9,4 +9,4 @@ This is the getting started guide for __development__. If you're interested in _
 3. __[Enable Travis-CI](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Travis-CI)__
   * Enable Travis-CI on your project fork, so that any commits you send to Github are automatically verified for correctness (e.g. meeting all [benchmark requirements](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#requirements)). 
 4. __Add Configurations__
-  * Create a [benchmark.cfg file](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Configuration-File)
+  * Create a [benchmark.cfg file](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Configuration-File), which is the benchmark.cfg.example with your specific configurations.
