@@ -12,6 +12,9 @@ The following requirements apply to all test types below.
 3. Specific characters and character case matter. Assume the client consuming your service's JSON responses will be using a case-sensitive language such as JavaScript. In other words, if a test specifies that a map's key is id, use id. Do not use Id or ID. This strictness is required not only because it's sensible but also because our automated validation checks are picky.
 
 ##Test types
+
+Each test type has their own requirements and specifications. Visit their pages for more details and complete requirements.
+
 1. [__JSON Serialization__](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/JSON-Serialization): This test exercises the framework fundamentals including keep-alive support, request routing, request header parsing, object instantiation, JSON serialization, response header generation, and request count throughput.
 2. [__Single Database Query__](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Single-Database-Query): This test exercises the framework's object-relational mapper (ORM), random number generator, database driver, and database connection pool.
 3. [__Multiple Database Queries__](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Multiple-Database-Queries): A variation of [Test #2](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Single-Database-Query) and also uses the __World__ table. Multiple rows are fetched to more dramatically punish the database driver and connection pool. At the highest queries-per-request tested (20), this test demonstrates all frameworks' convergence toward zero requests-per-second as database activity increases.
