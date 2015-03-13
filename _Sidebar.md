@@ -19,7 +19,7 @@
 * [Contributing Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Contributing-Guide)
 
 ####Development
-* [Testing](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Testing)
+* [Testing](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Testing-and-Debugging)
 * [Get More Info](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/More-Framework-Info)
 
 ####Community
