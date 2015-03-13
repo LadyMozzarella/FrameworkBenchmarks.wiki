@@ -24,5 +24,4 @@
 * [Run the Benchmark](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Running-the-Benchmark)
 
 ####Support
-* [Join the Conversation](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Join-the-Conversation)
 * [FAQ](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/FAQ)
