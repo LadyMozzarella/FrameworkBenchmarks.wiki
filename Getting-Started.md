@@ -1,7 +1,7 @@
 This is the getting started guide for __development__. If you're interested in __benchmarking__ please visit the [getting started guide for benchmarking](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Getting-Started-Benchmarking).
 
 1. __Get TFB__
-  * [Fork TFB to your own repository](https://help.github.com/articles/fork-a-repo/) the [TFB project](https://github.com/TechEmpower/FrameworkBenchmarks/).
+  * [Fork](https://help.github.com/articles/fork-a-repo/) the [TFB project](https://github.com/TechEmpower/FrameworkBenchmarks/) to your own repository.
   * Clone your TFB repository to your local environment to get started.
 2. __Set up a development environment__
   * Typically by using a remote server dedicated to this project or by using a virtual machine. Because you're getting set up for development, you can use an environment with a single computer running the database, the load generation system, and the web framework. 
