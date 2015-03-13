@@ -6,7 +6,7 @@ This is the getting started guide for __development__. If you're interested in _
 2. __Set up a development environment__  
   * Typically a TFB environment is set up by using a remote server dedicated to this project or by using a virtual machine. Because you're getting set up for development, you can use an environment with a single computer running the database, the load generation system, and the web framework. 
   * Get started quickly and [set up your development environment with vagrant](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Vagrant-Development-Environment), or
-  * [Click here for the guide to get your development environment set up.](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Installation-Guide) *Note: We provide scripts for configuring a Linux development environment using either Virtualbox or Amazon EC2, and are actively searching for help adding Windows.*
+  * [Click here for the guide to get your development environment set up.](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Installation-Guide) *Note: We provide [scripts](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Summary-of-Script-Directories) for configuring a Linux development environment using either Virtualbox or Amazon EC2, and are actively searching for help adding Windows.*
 3. __Enable Travis-CI__
   * [Enable Travis-CI](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Travis-CI) on your project fork, so that any commits you send to Github are automatically verified for correctness (e.g. meeting all [benchmark requirements](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#requirements)). 
 4. __Configure Your Environment__
