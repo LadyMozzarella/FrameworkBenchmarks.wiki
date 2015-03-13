@@ -217,3 +217,4 @@ $ toolset/run-tests.py --install server --verbose --install-only
 ```
 
 
+* Create a [benchmark.cfg file](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Configuration-File)
