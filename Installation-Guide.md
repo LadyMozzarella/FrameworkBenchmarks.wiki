@@ -1,6 +1,6 @@
 [Setup a development environment](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Development-Environment), typically by using a remote server dedicated to this project or by using a virtual machine. 
 
-Then enable [Travis-CI](https://travis-ci.org) on your project fork, so that any commits you send to Github are automatically verified for correctness (e.g. meeting all [benchmark requirements](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#requirements)). 
+Then [enable Travis-CI](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Travis-CI) on your project fork, so that any commits you send to Github are automatically verified for correctness (e.g. meeting all [benchmark requirements](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#requirements)). 
 This is as simple as going to travis-ci.org, using the `Log in with Github` button, and enabling Travis-CI for your fork. When your development is done and your changes pass the Travis-CI verification, submit a pull request with confidence that it can be merged quickly. 
 
 ## Installation Basics
