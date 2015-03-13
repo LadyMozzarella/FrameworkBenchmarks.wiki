@@ -51,12 +51,8 @@ There are two different tests listed for the `Compojure` framework,
     }
 
 * `framework:` Specifies the framework name.
-* `tests:` A list of tests that can be run for this framework. In many cases, 
-this contains a single element for the "default" test, but additional tests 
-can be specified.  Each test name must be unique when concatenated with the
-framework name. Each test will be run separately in our Rounds, so it is to your
-benefit to provide multiple variations in case one works better in some cases
-  * `setup_file:` The location of the [python setup file](#setup-files) that 
+* `tests:` A list of tests that can be run for this framework. In many cases, this contains a single element for the "default" test, but additional tests can be specified.  Each test name must be unique when concatenated with the framework name. Each test will be run separately in our Rounds, so it is to your benefit to provide multiple variations in case one works better in some cases.
+  * `setup_file:` The location of the [python setup file](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Setup-File) that 
   can start and stop the test, excluding the `.py` ending. If your different 
   tests require different setup approachs, use another setup file. 
   * `json_url (optional):` The URI to the JSON test, typically `/json`
