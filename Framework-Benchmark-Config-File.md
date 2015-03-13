@@ -93,6 +93,6 @@ benefit to provide multiple variations in case one works better in some cases
   * `versus (optional):` The name of another test (elsewhere in this project) that is a subset of this framework.  This allows for the generation of the framework efficiency chart in the results web site.  For example, Compojure is compared to "servlet" since Compojure is built on the Servlets platform.
 
 The requirements section 
-[here](http://www.techempower.com/benchmarks/#section=code&hw=peak&test=json) 
+[here](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#requirements) 
 explains the expected response for each URL as well all metadata 
 options available. 
