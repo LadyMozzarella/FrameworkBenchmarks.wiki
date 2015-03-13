@@ -1,5 +1,3 @@
-# Adding Frameworks or Tests
-
 When adding a new framework or new test to an existing 
 framework, please follow these steps:
 
