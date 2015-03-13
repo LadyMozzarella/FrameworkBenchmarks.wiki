@@ -1,0 +1,1 @@
+Enable [Travis-CI](https://travis-ci.org) on your project fork.
