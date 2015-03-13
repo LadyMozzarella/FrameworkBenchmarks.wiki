@@ -1,19 +1,8 @@
 This is the getting started guide for __benchmarking__. If you're interested in __development__ please visit the [getting started guide for development](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Getting-Started).
 
-This directory contains information for deploying the benchmark 
-on a range of cloud or self-hosted environments. While you can always use 
-*manual deployment*, automated scripts exist for many scenarios. 
+This directory contains information for deploying the benchmark on a range of cloud or self-hosted environments. While you can always use *manual deployment*, automated scripts exist for many scenarios. 
 
-Before forging ahead, you should determine if your primary interest is
-**development** or **benchmarking**. Once you know this, look at the 
-'Summary of Script Directories' section to figure out which directory
-has scripts relevant to your use case. 
-
-If your primary interest is **development**, e.g. adding or updating frameworks,
-you can use an environment with a single computer running the database, 
-the load generation system, and the web framework. We provide scripts for 
-configuring a Linux development environment using either Virtualbox or Amazon EC2,
-and are actively searching for help adding Windows.
+Take a look at the [Summary of Script Directories section](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Summary-of-Script-Directories) to figure out which directory has scripts relevant to your use case. 
 
 You will need three computers (or virtual machines) networked together to fill the three benchmark roles of database server, load generation server, and web framework server. We provide a Vagrant script to setup a full benchmark-ready Linux environment in Amazon EC2.
 
@@ -40,22 +29,7 @@ If you wish to benchmark a framework on a non-Amazon cloud, e.g. Azure or Racksp
 * Hosts the web frameworks under test
 * Operating system: `Windows Server 2012 Datacenter 64-bit` or `Ubuntu Server 14.04 LTS 64-bit`
 
-## Summary of Script Directories
-
-
-| Directory Name | Summary |
-| -------------- | :-------- |
-| [azure](azure)  | Scripts to help deploy onto Microsoft Azure
-| [common](common) | Common-use scripts that could be used in many environments
-| [vagrant-common](vagrant-common) | The core directory for vagrant-based setups. Currently only supports deplconfiguring Linux-based environments
-| [vagrant-aws](vagrant-aws) | Setup scripts for configuring Amazon such that you can use `vagrant-development` and `vagrant-production`. Also outlines Amazon-specific options, such as instance type, you can use with `vagrant-development` and `vagrant-production`
-| [vagrant-virtualbox](vagrant-virtualbox) | A readme defining all the Virtualbox-specific options you can use with `vagrant-development` and `vagrant-production`, such as amount of RAM per virtual machine
-| [vagrant-development](vagrant-development) | Sets up a development environment using a single Virtual Machine. Can use either Virtualbox (for a free, locally run virtual machine) or Amazon EC2 (for a `$1/day` remote virtual machine)
-| [vagrant-production](vagrant-production) | Sets up a 3-virtual machine environment in either Amazon or Virtualbox. If Amazon is used, this is intended to be an environment you could run an official `TechEmpower` round with. A 3-VM VirtualBox setup is mainly used to test-run in a free environment before launching into a paid environment
-
-
 ## Manual Deployment
-
 
 **Evaluation downloads**
 
