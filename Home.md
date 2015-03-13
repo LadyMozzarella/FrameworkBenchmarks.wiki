@@ -6,9 +6,6 @@ In a [March 2013 blog entry](https://www.techempower.com/blog/2013/03/28/framewo
 
 [Read more and see the latest results of our tests on Amazon EC2 and physical hardware](http://www.techempower.com/benchmarks/). 
 
-
-For descriptions of the test types that we run, see the [test requirements section](http://www.techempower.com/benchmarks/#section=code).
-
 Join in the conversation at our 
 [Google Group](https://groups.google.com/forum/?fromgroups=#!forum/framework-benchmarks), 
 or chat with us on [Freenode](https://freenode.net/faq.shtml#whatwhy) at `#techempower-fwbm`. 
