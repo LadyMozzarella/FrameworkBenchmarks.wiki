@@ -1,5 +1,3 @@
-# Project Overview 
-
 The full benchmark requires at least three computers:
 
 * `app server`: The computer that your framework will be launched on.
