@@ -1,3 +1,4 @@
-1. [Setup a development environment](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Development-Environment), typically by using a remote server dedicated to this project or by using a virtual machine. 
-2. [Enable Travis-CI](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Travis-CI) on your project fork, so that any commits you send to Github are automatically verified for correctness (e.g. meeting all [benchmark requirements](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#requirements)). 
-3. Create a [benchmark.cfg file](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Configuration-File)
+1. Fork and clone the [TFB project](https://github.com/TechEmpower/FrameworkBenchmarks/).
+2. [Setup a development environment](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Development-Environment), typically by using a remote server dedicated to this project or by using a virtual machine. 
+3. [Enable Travis-CI](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Travis-CI) on your project fork, so that any commits you send to Github are automatically verified for correctness (e.g. meeting all [benchmark requirements](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#requirements)). 
+4. Create a [benchmark.cfg file](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Configuration-File)
