@@ -11,7 +11,7 @@ The following requirements apply to all test types below.
 
 3. Specific characters and character case matter. Assume the client consuming your service's JSON responses will be using a case-sensitive language such as JavaScript. In other words, if a test specifies that a map's key is id, use id. Do not use Id or ID. This strictness is required not only because it's sensible but also because our automated validation checks are picky.
 
-##Test types
+##Test Types
 
 Each test type has their own requirements and specifications. Visit their pages for more details and complete requirements.
 
