@@ -7,7 +7,5 @@
 |implementation|Sometimes called "test implementations," these are the bodies of code and configuration created to test permutations according to the requirements. These are frequently contributed by the developer community. Basically, together with the toolset, test implementations are the meat of this project.|
 |toolset|A set of Python scripts that run our tests.|
 |run|An execution of the benchmark toolset across the suite of test implementations, either in full or in part, in order to capture results for any purpose.|
-preview
-A capture of data from a run used by project participants to sanity-check prior to an official round.
-round
-A posting of "official" results on this web site. This is mostly for ease of consumption by readers and good-spirited & healthy competitive bragging rights. For in-depth analysis, we encourage you to examine the source code and run the tests on your own hardware.
+|preview|A capture of data from a run used by project participants to sanity-check prior to an official round.|
+|round|A posting of "official" results on this web site. This is mostly for ease of consumption by readers and good-spirited & healthy competitive bragging rights. For in-depth analysis, we encourage you to examine the source code and run the tests on your own hardware.|
