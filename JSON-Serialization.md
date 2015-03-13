@@ -2,6 +2,9 @@
 This test exercises the framework fundamentals including keep-alive support, request routing, request header parsing, object instantiation, JSON serialization, response header generation, and request count throughput.
 
 ##Requirements
+
+In addition to the requirements listed below, please note the [general requirements](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#general-requirements) (listed on the [Framework Tests](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests) page) that apply to all implemented tests.
+
 1. For each request, an object mapping the key `message` to `Hello, World!` must be instantiated.
 2. The recommended URI is __/json__.
 3. A JSON serializer must be used to convert the object to JSON.
