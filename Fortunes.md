@@ -2,6 +2,9 @@
 This test exercises the ORM, database connectivity, dynamic-size collections, sorting, server-side templates, XSS countermeasures, and character encoding.
 
 ##Requirements
+
+In addition to the requirements listed below, please note the [general requirements](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#general-requirements) (listed on the [Framework Tests](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests) page) that apply to all implemented tests.
+
 1. The recommended URI is __/fortunes__.
 2. A __Fortune__ database table contains a dozen Unix-style fortune-cookie messages.
 3. The schema for __Fortune__ is __id__ (int, primary key) and __message__ (varchar), except for MongoDB, wherein the identity column is <strong>_id</strong>, with the leading underscore.
