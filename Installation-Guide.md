@@ -1,3 +1,7 @@
+Take a look at the [Summary of Script Directories section](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Summary-of-Script-Directories) to figure out which directory has scripts relevant to your use case. 
+
+#Installation Basics
+
 In order for SSH to work appropriately, the user on **each machine** will need to be 
 set up to have passwordless sudo access.
 
