@@ -8,7 +8,6 @@
 * [Basic Concepts](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Concepts)
 * [Intro to Codebase](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Codebase)
 * [Framework Tests](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests)
-* [Find language or Framework Specific Help](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Find-Specific-Instructions)
 
 ####Contribute
 * [Quick Start Guide](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Quick-Start-Guide)
@@ -18,6 +17,7 @@
 
 ####Development
 * [Testing](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Testing)
+* [Get More Info](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/More-Framework-Info)
 
 ####Community
 * [Join the Conversation](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Join-the-Conversation)
