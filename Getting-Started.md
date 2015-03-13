@@ -1,7 +1,8 @@
 This is the getting started guide for __development__. If you're interested in __benchmarking__ please visit the [getting started guide for benchmarking](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Getting-Started-Benchmarking).
 
-##Set Up a Development Environment 
-1. [Fork TFB to your own repository](https://help.github.com/articles/fork-a-repo/) the [TFB project](https://github.com/TechEmpower/FrameworkBenchmarks/) and clone your TFB repository to your local environment to get started.
+1. Get TFB
+  * [Fork TFB to your own repository](https://help.github.com/articles/fork-a-repo/) the [TFB project](https://github.com/TechEmpower/FrameworkBenchmarks/).
+  * Clone your TFB repository to your local environment to get started.
 2. Setup a development environment, typically by using a remote server dedicated to this project or by using a virtual machine. Because you're getting set up for development, you can use an environment with a single computer running the database, the load generation system, and the web framework. We provide scripts for configuring a Linux development environment using either Virtualbox or Amazon EC2,
 and are actively searching for help adding Windows. [Click here for the guide to get your development environment set up.](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Installation-Guide)
 3. [Enable Travis-CI](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Travis-CI) on your project fork, so that any commits you send to Github are automatically verified for correctness (e.g. meeting all [benchmark requirements](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#requirements)). 
