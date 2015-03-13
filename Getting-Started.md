@@ -8,5 +8,5 @@ This is the getting started guide for __development__. If you're interested in _
   * We provide scripts for configuring a Linux development environment using either Virtualbox or Amazon EC2, and are actively searching for help adding Windows. [Click here for the guide to get your development environment set up.](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Installation-Guide)
 3. __Enable Travis-CI__
   * [Enable Travis-CI](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Travis-CI) on your project fork, so that any commits you send to Github are automatically verified for correctness (e.g. meeting all [benchmark requirements](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Framework-Tests#requirements)). 
-4. __Add Configurations__
+4. __Configure Your Environment__
   * Create a [benchmark.cfg file](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Configuration-File), which is the benchmark.cfg.example with your specific configurations.
