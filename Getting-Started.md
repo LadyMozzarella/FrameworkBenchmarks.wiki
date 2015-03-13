@@ -1,4 +1,4 @@
-This is the getting started guide for __development__. If you're interested in __benchmarking__ please visit the [getting started guide for development](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Getting-Started-Benchmarking).
+This is the getting started guide for __development__. If you're interested in __benchmarking__ please visit the [getting started guide for benchmarking](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Getting-Started-Benchmarking).
 
 
 
