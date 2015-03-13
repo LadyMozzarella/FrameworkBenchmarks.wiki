@@ -1,3 +1,5 @@
+Each script directory has a README, which will contain specific instructions related to seting up the relevant deployment/development environment.
+
 | Directory Name | Summary |
 | -------------- | :-------- |
 | [azure](azure)  | Scripts to help deploy onto Microsoft Azure
