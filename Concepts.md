@@ -1,4 +1,4 @@
-#Servers
+##Servers
 
 The full benchmark requires at least three computers:
 
