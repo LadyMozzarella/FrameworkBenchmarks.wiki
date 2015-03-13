@@ -2,7 +2,9 @@ We invite fans of frameworks and especially authors or maintainers of frameworks
 
 This project is evolving and we will periodically add new test types. As new test types are added, we encourage but do not require contributors of previous implementations to implement tests for the new test types. Wholly new test implementations are also encouraged to include all test types but are not required to do so. If you have limited time, we recommend you start with the easiest test types (1, 2, 3, and 6) and then continue beyond those as time permits.
 
-##General requirements
+#Requirements
+
+##General Requirements
 The following requirements apply to all test types below.
 
 1. All test implementations __should be production-grade__. The particulars of this will vary by framework and platform, but the general sentiment is that the code and configuration should be suitable for a production deployment. The word should is used here because production-grade is our goal, but we don't want this to be a roadblock. If you're submitting a new test and uncertain whether your code is production-grade, submit it anyway and then solicit input from other subject-matter experts.
@@ -11,7 +13,7 @@ The following requirements apply to all test types below.
 
 3. Specific characters and character case matter. Assume the client consuming your service's JSON responses will be using a case-sensitive language such as JavaScript. In other words, if a test specifies that a map's key is id, use id. Do not use Id or ID. This strictness is required not only because it's sensible but also because our automated validation checks are picky.
 
-##Test Types
+##Test Types & Specific Requirements
 
 Each test type has their own requirements and specifications. Visit their pages for more details and complete requirements.
 
