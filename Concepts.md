@@ -31,5 +31,5 @@ See `toolset/run-tests.py --help` for a description of each flag.
 For running in *verify* mode, you can set the various hosts to `localhost`. 
 For running in *benchmark* mode, you will need all of the servers' IP addresses.
 
-Note: environment variables can also be used for a number of the arguments.
+*Note: environment variables can also be used for a number of the arguments.*
 
