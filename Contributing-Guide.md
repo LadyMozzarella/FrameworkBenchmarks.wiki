@@ -26,6 +26,6 @@ framework directories
 * **Use the Development Virtual Machine**: Our Vagrant scripts can setup a VM for you
 that looks nearly identical to our test environment. This is even better than relying
 on the Travis-CI verification, and you are strongly encouraged to use this. See 
-the [deployment directory](deployment) for specifics
+the [deployment directory](https://github.com/TechEmpower/FrameworkBenchmarks/tree/master/deployment) for specifics
 
 ---
