@@ -21,6 +21,7 @@
 ####Development
 * [Testing and Debugging](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Testing-and-Debugging)
 * [Get More Info](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/More-Framework-Info)
+* [Run the Benchmark](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Running-the-Benchmark)
 
 ####Community
 * [Join the Conversation](https://github.com/LadyMozzarella/FrameworkBenchmarks/wiki/Join-the-Conversation)
